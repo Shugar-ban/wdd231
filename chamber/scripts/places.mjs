@@ -4,7 +4,7 @@ export const places = [
         address: "Osogbo, Osun State, Nigeria",
         description:
             "A UNESCO World Heritage Site known for its sacred forest, shrines, sculptures, and annual Osun festival.",
-        image: "images/osun-grove.webp"
+        image: "../images/osun-grove.webp"
     },
 
     {
@@ -12,7 +12,7 @@ export const places = [
         address: "Erin-Ijesha, Osun State, Nigeria",
         description:
             "A popular tourist destination featuring seven levels of waterfalls surrounded by lush vegetation.",
-        image: "images/erin-ijesha.webp"
+        image: "../images/erin-ijesha.jpg"
     },
 
     {
@@ -20,7 +20,7 @@ export const places = [
         address: "Iwo, Osun State, Nigeria",
         description:
             "One of the most prominent landmarks in Iwo, recognized for its impressive architecture and cultural significance.",
-        image: "images/iwo-mosque.webp"
+        image: "../images/iwo-mosque.jpg"
     },
 
     {
@@ -28,7 +28,7 @@ export const places = [
         address: "Oke-Ila, Osun State, Nigeria",
         description:
             "A scenic natural waterfall destination surrounded by rocky hills and beautiful landscapes.",
-        image: "images/ayinkunugba.webp"
+        image: "../images/ayinkunugba.jpg"
     },
 
     {
@@ -36,7 +36,7 @@ export const places = [
         address: "Osogbo, Osun State, Nigeria",
         description:
             "A cultural museum preserving historical artifacts and showcasing the rich heritage of the Yoruba people.",
-        image: "images/museum.webp"
+        image: "../images/museum.jpg"
     },
 
     {
@@ -44,7 +44,7 @@ export const places = [
         address: "Ile-Ife, Osun State, Nigeria",
         description:
             "A picturesque reservoir that provides water resources while serving as a recreational attraction.",
-        image: "images/opa-reservoir.webp"
+        image: "../images/opa-reservoir.jpg"
     },
 
     {
@@ -52,7 +52,7 @@ export const places = [
         address: "Ile-Ife, Osun State, Nigeria",
         description:
             "A family-friendly zoo featuring a variety of wildlife species and educational opportunities.",
-        image: "images/oau-zoo.webp"
+        image: "../images/oau-zoo.jpg"
     },
 
     {
@@ -60,6 +60,6 @@ export const places = [
         address: "Erin-Ijesha, Osun State, Nigeria",
         description:
             "A resort destination offering lodging, relaxation, and easy access to the nearby waterfalls.",
-        image: "images/olumirin.webp"
+        image: "../images/olumirin.jpg"
     }
 ];
